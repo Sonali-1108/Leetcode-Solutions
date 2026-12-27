@@ -66,6 +66,7 @@ My daily LeetCode solutions
 | [2652-sum-multiples](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/2652-sum-multiples/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 | [3099-harshad-number](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/3099-harshad-number/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -79,6 +80,7 @@ My daily LeetCode solutions
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -87,6 +89,7 @@ My daily LeetCode solutions
 | [1920-build-array-from-permutation](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2169-count-operations-to-obtain-zero](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
