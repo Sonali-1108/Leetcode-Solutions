@@ -33,6 +33,7 @@ My daily LeetCode solutions
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/2706-buy-two-chocolates/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -243,6 +244,7 @@ My daily LeetCode solutions
 | [1732-find-the-highest-altitude](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/1893-check-if-all-the-integers-in-a-range-are-covered/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/2574-left-and-right-sum-differences/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sonali-1108/Leetcode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
